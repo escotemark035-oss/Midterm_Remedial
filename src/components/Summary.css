@@ -1,0 +1,14 @@
+.summary-container {
+  text-align: center;
+  background-color: #ffffff;
+  width: 400px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.summary-container h3 {
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
